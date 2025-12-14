@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshada Darp - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <a href="#home" class="logo">Harshada <span>Darp</span></a>
+        
+        <!-- Fixed the icon class -->
+        <i class='bx bx-menu' id="menu-icon"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active">Home</a>
+            <a href="#education">Education</a>
+            <a href="#service">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1>Hi, It's <span>Harshada</span></h1>
+            <h3 class="text-animation">I'm a <span></span></h3>
+            <p>Frontend Developer, Backend Developer and Data Analyst</p>
+            
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/harshada-darp-925023230?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/harshada22git"><i class="fa-brands fa-github"></i></a>
+                
+            </div>
+            
+            <div class="btn-group">
+                <a href="#" class="btn">Hire Me</a>
+                <a href="#contact" class="btn">Contact</a>
+            </div>
+        </div>
+        
+        <div class="home-img">
+            <!-- Use relative path for image -->
+            <img src="images/IMG_3904[1] ++.jpg" alt="Harshada Darp">
+        </div>
+    </section>
+
+    <section class="education" id="education">
+        <h1 class="heading">Education</h1>
+
+        <div class="timeline-items">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2018-2019</div>
+                <div class="timeline-content">
+                    <h3>SSC (10th Grade)</h3>
+                    <p>Completed Secondary School Certificate with excellent academic performance. Developed foundation in mathematics and science.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2020-2021</div>
+                <div class="timeline-content">
+                    <h3>HSC (12th Grade)</h3>
+                    <p>Completed Higher Secondary Certificate in Science stream. Focused on physics, chemistry, and mathematics with computer science.</p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">2021-2026</div>
+                <div class="timeline-content">
+                    <h3>University - Integrated(MCA) </h3>
+                    <p>Pursuing Postgraduation degree in Computer Science. Learning programming, algorithms, web development, data structures, and database management.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="service" id="service">
+        <h2 class="heading">Services</h2>
+
+        <div class="service-container">
+            <div class="service-box">
+                <div class="service-info">
+                    <h4>Frontend Development</h4>
+                    <p>Creating responsive and interactive user interfaces using HTML, CSS, JavaScript, and modern frameworks like React.js.</p>
+                </div>
+            </div>
+
+            <div class="service-box">
+                <div class="service-info">
+                    <h4>Backend Development</h4>
+                    <p>Building server-side applications, REST APIs, and database management using Node.js, Express, MongoDB, and SQL.</p>
+                </div>
+            </div>
+
+            <div class="service-box">
+                <div class="service-info">
+                    <h4>Data Analysis</h4>
+                    <p>Analyzing datasets, creating visualizations, and deriving insights using Python, Pandas, NumPy, and visualization tools.</p>
+                </div>
+            </div>
+
+            <div class="service-box">
+                <div class="service-info">
+                    <h4>Full Stack Development</h4>
+                    <p>End-to-end web application development combining frontend and backend technologies for complete solutions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+
+        <form action="#">
+            <div class="input-group">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                </div>
+                <div class="input-box">
+                    <input type="tel" placeholder="Phone Number">
+                    <input type="text" placeholder="Subject">
+                </div>
+            </div>
+            
+            <div class="input-group-2">
+                <textarea name="message" cols="30" rows="10" placeholder="Your Message" required></textarea>
+                <input type="submit" value="Send Message" class="btn">
+            </div>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <div class="social">
+            <a href="https://www.linkedin.com/in/harshada-darp-925023230?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://github.com/harshada22git"><i class="fa-brands fa-github"></i></a>
+           
+        </div>
+
+        <ul class="list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#service">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <p class="copyright">© 2024 Harshada Darp. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
